@@ -1,1 +1,1 @@
-[Cloudant on IBM Cloud](https://github.com/lidderupk/couchdb-intro/wiki/1.-Cloudant-on-IBM-Cloud)
+[Cloudant on IBM Cloud](1.-Cloudant-on-IBM-Cloud)
