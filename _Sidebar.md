@@ -1,1 +1,1 @@
-[first link](https://www.getpostman.com/downloads/)
+[Cloudant on IBM Cloud](https://github.com/lidderupk/couchdb-intro/wiki/1.-Cloudant-on-IBM-Cloud)
