@@ -18,6 +18,15 @@ function (doc) {
 }
 ```
 
+country and age
+```
+function (doc) {
+  if(doc.country && doc.age) {
+  emit([doc.country, doc.age], {"first_name":doc.first_name, "last_name":doc.last_name});
+  }
+}
+```
+
 ## Exercises
 1. List all users from Albania who are 30 year or less
 2. How many males and females in each country ?
